@@ -10,6 +10,10 @@
 
 <img src="docs/images/demo.gif" width="300" alt="Typing Berlin and Paris, seeing 185 songs, picking a playlist and driving">
 
+<br>
+
+<a href="https://www.paypal.com/ncp/payment/BR8EPXA9AKQYU"><img src="https://raw.githubusercontent.com/RI-Music/Ri-Music/main/docs/images/donate.svg" width="200" alt="Donate with PayPal"></a>
+
 </div>
 
 ## A look inside
