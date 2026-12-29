@@ -1,20 +1,22 @@
 <div align="center">
 
-<img src="public/icon-192.png" width="88" alt="Ri Maps logo">
+<a href="https://www.paypal.com/ncp/payment/BR8EPXA9AKQYU"><img src="https://raw.githubusercontent.com/RI-Music/Ri-Music/main/docs/images/support.svg" height="50" alt="Buy me a coffee (PayPal)"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/ri.projects"><img src="https://raw.githubusercontent.com/RI-Music/Ri-Music/main/docs/images/instagram-ri.svg" height="50" alt="Instagram @ri.projects"></a>
+
+</div>
+
+<div align="center">
+
+<img src="public/icon-192.png" width="96" alt="Ri Maps logo">
 
 # Ri Maps
 
+[![Release](https://img.shields.io/github/v/release/Ri-Maps/Ri-Maps?color=e8476a)](https://github.com/Ri-Maps/Ri-Maps/releases/latest) [![License](https://img.shields.io/badge/license-Apache--2.0-8b7bff)](LICENSE) ![Web, Android and iPhone](https://img.shields.io/badge/runs%20on-Web%20%7C%20Android%20%7C%20iPhone-34c98a)
+
 **Every trip, counted in songs.**<br>Say where you’re going, paste a playlist, and drive a road coloured by your music.
 
-[**Website**](https://rimaps.app/) · [**Open the app**](https://rimaps.app/app/) · [**Download for Android and iPhone**](https://github.com/OmarHawash-Ri/Ri-Maps/releases/latest)
+[**Website**](https://rimaps.app/) · [**Open the app**](https://rimaps.app/app/) · [**Download for Android and iPhone**](https://github.com/Ri-Maps/Ri-Maps/releases/latest)
 
 <img src="docs/images/demo.gif" width="300" alt="Typing Berlin and Paris, seeing 185 songs, picking a playlist and driving">
-
-<br>
-
-<a href="https://www.paypal.com/ncp/payment/BR8EPXA9AKQYU"><img src="https://raw.githubusercontent.com/RI-Music/Ri-Music/main/docs/images/donate.svg" width="200" alt="Donate with PayPal"></a>
-
-<a href="https://www.instagram.com/ri.projects"><img src="https://raw.githubusercontent.com/RI-Music/Ri-Music/main/docs/images/instagram-ri-projects.svg" height="36" alt="Instagram @ri.projects"></a>
 
 </div>
 
