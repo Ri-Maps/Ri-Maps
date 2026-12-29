@@ -22,3 +22,5 @@ Say where you are starting and going, paste a playlist link, and Ri Maps lines t
 - [Downloads](https://github.com/OmarHawash-Ri/Ri-Maps/releases/latest)
 - [Source code](https://github.com/OmarHawash-Ri/Ri-Maps): Apache 2.0, credit required
 - [Maker](https://github.com/OmarHawash-Ri)
+
+Latest version: 1.6 (Android .apk, iPhone .ipa, web).
